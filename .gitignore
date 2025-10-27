@@ -1,0 +1,60 @@
+# Build results
+bin/
+obj/
+/packages/
+
+# JetBrains Rider
+.idea/
+.idea_modules/
+*.sln.iml
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+riderModule.iml
+/_ReSharper.Caches/
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/httpRequests/
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Visual Studio cache/options
+.vs/
+
+# Test Results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.trx
+
+# NuGet
+*.nupkg
+*.snupkg
+**/packages/*
+!**/packages/build/
+
+# Build outputs
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rm/
+[Aa]rm64/
+bld/
+[Bb]in/
+[Oo]bj/
+
+# .NET Core
+project.lock.json
+project.fragment.lock.json
+artifacts/
