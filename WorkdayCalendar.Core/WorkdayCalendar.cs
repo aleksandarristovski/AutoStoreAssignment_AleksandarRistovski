@@ -33,7 +33,7 @@ public class WorkdayCalendar
     }
 
     /// <summary>
-    /// Calculate a new date/time by adding the specified increment in workdays.
+    /// Calculate a new date/time by adding the specified increment in workdays
     /// </summary>
     public DateTime GetWorkdayIncrement(DateTime startDate, double incrementInWorkdays)
     {
@@ -41,10 +41,8 @@ public class WorkdayCalendar
         var currentDate = NormalizeToWorkingHours(startDate);
         var hoursInWorkday = (_workdayEnd - _workdayStart).TotalHours;
 
-        // Handle negative increments
         var goingBackwards = incrementInWorkdays < 0;
         var directionMultiplier = goingBackwards ? -1 : 1;
-
         var remainingDays = Math.Abs(incrementInWorkdays);
 
         while (remainingDays > 0)
